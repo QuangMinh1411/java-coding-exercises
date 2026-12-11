@@ -1,5 +1,7 @@
 package week2.tuesday;
 
+import month1_syntax_brainstorm.week2.tuesday.DigitCount;
+
 /** Chạy trực tiếp bằng main, không cần thư viện kiểm thử. */
 public class DigitCountTest {
     public static void main(String[] args) {

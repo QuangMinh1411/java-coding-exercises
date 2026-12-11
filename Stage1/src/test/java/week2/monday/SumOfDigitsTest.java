@@ -1,5 +1,7 @@
 package week2.monday;
 
+import month1_syntax_brainstorm.week2.monday.SumOfDigits;
+
 /** Chạy trực tiếp bằng main, không cần thư viện kiểm thử. */
 public class SumOfDigitsTest {
     public static void main(String[] args) {

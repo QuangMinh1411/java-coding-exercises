@@ -1,8 +1,8 @@
 package week3.a2;
 
 import java.util.Arrays;
-import week3.thursday.LetterFrequencyCounter;
-import week3.wednesday.AsciiTextAnalyzer;
+import month1_syntax_brainstorm.week3.thursday.LetterFrequencyCounter;
+import month1_syntax_brainstorm.week3.wednesday.AsciiTextAnalyzer;
 
 /** Ca biên và phản ví dụ cho hai bài tuần 3 và hai biến thể Bài 2; chạy bằng main. */
 public class BoundaryVariantsTest {

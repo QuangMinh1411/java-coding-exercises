@@ -1,5 +1,7 @@
 package week3.wednesday;
 
+import month1_syntax_brainstorm.week3.wednesday.InPlaceArrayReverser;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra phương thức reverseInPlace trên nhiều kích thước mảng và đầu vào lỗi. */

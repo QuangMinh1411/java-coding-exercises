@@ -1,5 +1,7 @@
 package week4.thursday;
 
+import month1_syntax_brainstorm.week4.thursday.ConsoleMenu;
+
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;

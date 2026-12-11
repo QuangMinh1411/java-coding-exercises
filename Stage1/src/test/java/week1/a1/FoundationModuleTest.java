@@ -1,8 +1,8 @@
 package week1.a1;
 
-import week1.monday.SafeDivision;
-import week1.tuesday.TemperatureAndRectangle;
-import week1.tuesday.TemperatureRoundTrip;
+import month1_syntax_brainstorm.week1.monday.SafeDivision;
+import month1_syntax_brainstorm.week1.tuesday.TemperatureAndRectangle;
+import month1_syntax_brainstorm.week1.tuesday.TemperatureRoundTrip;
 
 /** Kiểm tra độc lập bằng main; không cần JUnit. */
 public class FoundationModuleTest {

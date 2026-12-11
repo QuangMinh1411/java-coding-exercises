@@ -1,5 +1,7 @@
 package week3.tuesday;
 
+import month1_syntax_brainstorm.week3.tuesday.RandomDigitCounter;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra bộ đếm chữ số 0..9, tính ngẫu nhiên và lỗi đầu vào. */

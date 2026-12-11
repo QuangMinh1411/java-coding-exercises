@@ -1,8 +1,8 @@
 package week1.a2;
 
-import week1.thursday.FebruaryDays;
-import week1.thursday.LeapYear;
-import week1.wednesday.ElementaryExercises;
+import month1_syntax_brainstorm.week1.thursday.FebruaryDays;
+import month1_syntax_brainstorm.week1.thursday.LeapYear;
+import month1_syntax_brainstorm.week1.wednesday.ElementaryExercises;
 
 /** Kiem tra ca bien va tai hien phan vi du; chay bang main, khong can JUnit. */
 public class BoundaryVariantsTest {

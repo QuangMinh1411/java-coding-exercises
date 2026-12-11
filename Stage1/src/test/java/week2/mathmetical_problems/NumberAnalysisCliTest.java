@@ -1,5 +1,8 @@
 package week2.mathmetical_problems;
 
+import month1_syntax_brainstorm.week2.mathmetical_problems.MathProblemsDemo;
+import month1_syntax_brainstorm.week2.mathmetical_problems.NumberAnalysisCli;
+
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;

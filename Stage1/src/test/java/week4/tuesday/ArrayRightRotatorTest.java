@@ -1,5 +1,7 @@
 package week4.tuesday;
 
+import month1_syntax_brainstorm.week4.tuesday.ArrayRightRotator;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra xoay phải mảng bằng cả bản mảng phụ và bản đảo 3 lần tại chỗ. */

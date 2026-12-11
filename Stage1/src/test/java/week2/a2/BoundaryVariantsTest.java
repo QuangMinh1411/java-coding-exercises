@@ -1,9 +1,9 @@
 package week2.a2;
 
-import week2.friday.PrimeCheckBeforeFix;
-import week2.thursday.EuclideanGcd;
-import week2.thursday.LeastCommonMultiple;
-import week2.wednesday.PrimeNumbers;
+import month1_syntax_brainstorm.week2.friday.PrimeCheckBeforeFix;
+import month1_syntax_brainstorm.week2.thursday.EuclideanGcd;
+import month1_syntax_brainstorm.week2.thursday.LeastCommonMultiple;
+import month1_syntax_brainstorm.week2.wednesday.PrimeNumbers;
 
 /** Ca biên và phản ví dụ cho hai biến thể Bài 2, chạy trực tiếp bằng main. */
 public class BoundaryVariantsTest {

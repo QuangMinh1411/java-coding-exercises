@@ -1,5 +1,8 @@
 package week4.friday;
 
+import month1_syntax_brainstorm.week4.friday.TimedPractice;
+import month1_syntax_brainstorm.week4.friday.TimedPracticeBeforeFix;
+
 import java.util.Arrays;
 import java.util.function.IntToLongFunction;
 import java.util.function.ToIntFunction;

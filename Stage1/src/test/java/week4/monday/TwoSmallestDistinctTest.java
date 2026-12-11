@@ -2,7 +2,9 @@ package week4.monday;
 
 import java.util.Arrays;
 import java.util.Optional;
-import week4.monday.TwoSmallestDistinct.DistinctPair;
+
+import month1_syntax_brainstorm.week4.monday.TwoSmallestDistinct;
+import month1_syntax_brainstorm.week4.monday.TwoSmallestDistinct.DistinctPair;
 
 /** Chạy main để kiểm tra tìm hai giá trị nhỏ nhất phân biệt, kể cả biên {@link Integer#MAX_VALUE}. */
 public class TwoSmallestDistinctTest {

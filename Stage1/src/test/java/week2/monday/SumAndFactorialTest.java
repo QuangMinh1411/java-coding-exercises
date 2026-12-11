@@ -1,5 +1,7 @@
 package week2.monday;
 
+import month1_syntax_brainstorm.week2.monday.SumAndFactorial;
+
 /** Kiểm tra kết quả và miền đầu vào; chạy trực tiếp bằng main, không cần thư viện. */
 public class SumAndFactorialTest {
     public static void main(String[] args) {

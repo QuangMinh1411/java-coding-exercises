@@ -1,5 +1,7 @@
 package week3.monday;
 
+import month1_syntax_brainstorm.week3.monday.ArrayStatistics;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra kết quả, lỗi đầu vào và việc giữ nguyên mảng. */

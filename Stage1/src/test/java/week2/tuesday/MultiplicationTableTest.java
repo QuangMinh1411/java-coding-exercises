@@ -1,5 +1,7 @@
 package week2.tuesday;
 
+import month1_syntax_brainstorm.week2.tuesday.MultiplicationTable;
+
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;

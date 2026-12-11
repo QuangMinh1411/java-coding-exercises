@@ -1,5 +1,7 @@
 package week3.thursday;
 
+import month1_syntax_brainstorm.week3.thursday.LockerPuzzle;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra bài toán Locker Puzzle với 100 tủ, trường hợp biên và đầu vào lỗi. */

@@ -1,5 +1,7 @@
 package week2.wednesday;
 
+import month1_syntax_brainstorm.week2.wednesday.PrimeNumbers;
+
 import java.util.List;
 
 /** Chạy trực tiếp bằng main, không cần thư viện kiểm thử. */

@@ -1,5 +1,7 @@
 package week2.friday;
 
+import month1_syntax_brainstorm.week2.friday.PrimeCheck;
+
 /** Cùng một bộ test chạy trước và sau sửa; thất bại bằng AssertionError. */
 public class PrimeBoundaryDemoTest {
     public static void main(String[] args) {

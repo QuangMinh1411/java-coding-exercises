@@ -1,5 +1,7 @@
 package week3.wednesday;
 
+import month1_syntax_brainstorm.week3.wednesday.AsciiTextAnalyzer;
+
 /** Kiểm tra quy tắc ASCII, nguyên âm và palindrome; chạy trực tiếp bằng main. */
 public class AsciiTextAnalyzerTest {
     public static void main(String[] args) {

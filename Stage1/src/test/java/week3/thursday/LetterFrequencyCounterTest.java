@@ -1,5 +1,7 @@
 package week3.thursday;
 
+import month1_syntax_brainstorm.week3.thursday.LetterFrequencyCounter;
+
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;

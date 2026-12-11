@@ -5,8 +5,9 @@ import java.nio.file.Path;
 import java.util.Arrays;
 import java.util.Scanner;
 import java.util.concurrent.TimeUnit;
-import week3.monday.ArrayStatistics;
-import week3.tuesday.ArrayReverseAndSearch;
+import month1_syntax_brainstorm.week3.monday.ArrayStatistics;
+import month1_syntax_brainstorm.week3.saturday.UtilityMenu;
+import month1_syntax_brainstorm.week3.tuesday.ArrayReverseAndSearch;
 
 /**
  * Kiểm thử đơn vị cho bộ phân tích cú pháp mảng, bất biến mảng ngoài chức năng đảo,

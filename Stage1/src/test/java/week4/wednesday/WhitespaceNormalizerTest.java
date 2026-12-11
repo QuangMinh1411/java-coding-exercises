@@ -1,6 +1,7 @@
 package week4.wednesday;
 
-import week4.wednesday.WhitespaceNormalizer.NormalizationResult;
+import month1_syntax_brainstorm.week4.wednesday.WhitespaceNormalizer;
+import month1_syntax_brainstorm.week4.wednesday.WhitespaceNormalizer.NormalizationResult;
 
 /** Chạy main để kiểm tra chuẩn hóa khoảng trắng ASCII và đếm số từ. */
 public class WhitespaceNormalizerTest {

@@ -1,5 +1,8 @@
 package week3.friday;
 
+import month1_syntax_brainstorm.week3.friday.StringMenu;
+import month1_syntax_brainstorm.week3.friday.StringMenuBeforeFix;
+
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;

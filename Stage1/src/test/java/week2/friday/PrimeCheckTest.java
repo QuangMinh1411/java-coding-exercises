@@ -1,5 +1,8 @@
 package week2.friday;
 
+import month1_syntax_brainstorm.week2.friday.PrimeCheck;
+import month1_syntax_brainstorm.week2.friday.PrimeCheckBeforeFix;
+
 import java.util.function.IntPredicate;
 
 /** Regression test bắt lỗi bỏ sót ước ở căn bậc hai, dùng chung cho bản lỗi và bản sửa. */

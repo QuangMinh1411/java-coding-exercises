@@ -1,5 +1,7 @@
 package week3.monday;
 
+import month1_syntax_brainstorm.week3.monday.StudentGrades;
+
 import java.util.Arrays;
 
 /** Chạy main để kiểm tra xếp loại học lực, giá trị biên và lỗi đầu vào. */

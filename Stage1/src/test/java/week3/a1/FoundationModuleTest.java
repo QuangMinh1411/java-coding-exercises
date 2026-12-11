@@ -1,10 +1,12 @@
 package week3.a1;
 
 import java.util.Arrays;
-import week3.monday.ArrayStatistics;
-import week3.monday.StudentGrades;
-import week3.tuesday.ArrayReverseAndSearch;
-import week3.tuesday.RandomDigitCounter;
+
+import month1_syntax_brainstorm.week3.a1.FoundationModule;
+import month1_syntax_brainstorm.week3.monday.ArrayStatistics;
+import month1_syntax_brainstorm.week3.monday.StudentGrades;
+import month1_syntax_brainstorm.week3.tuesday.ArrayReverseAndSearch;
+import month1_syntax_brainstorm.week3.tuesday.RandomDigitCounter;
 
 /** Kiểm tra tích hợp và hợp đồng cho A1 tuần 3; chạy trực tiếp bằng main. */
 public class FoundationModuleTest {

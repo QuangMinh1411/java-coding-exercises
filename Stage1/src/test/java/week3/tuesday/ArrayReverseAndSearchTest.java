@@ -1,5 +1,7 @@
 package week3.tuesday;
 
+import month1_syntax_brainstorm.week3.tuesday.ArrayReverseAndSearch;
+
 import java.util.Arrays;
 
 /** Kiểm tra reverseInPlace và indexOf; chạy trực tiếp bằng main. */

@@ -1,5 +1,8 @@
 package week4.wednesday;
 
+import month1_syntax_brainstorm.week4.wednesday.WhitespaceNormalizer;
+import month1_syntax_brainstorm.week4.wednesday.WordLimiter;
+
 /** Chạy main để kiểm tra giới hạn chuỗi ở n từ đầu với n=0, nhiều khoảng trắng và biên lỗi. */
 public class WordLimiterTest {
     public static void main(String[] args) {
