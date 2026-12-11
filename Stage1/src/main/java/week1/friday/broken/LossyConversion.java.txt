@@ -1,0 +1,9 @@
+package week1.friday;
+
+public class LossyConversion {
+    public static void main(String[] args) {
+        double value = 19.99;
+        int result = (int) value;
+        System.out.println(result);
+    }
+}
