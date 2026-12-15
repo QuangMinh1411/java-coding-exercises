@@ -2,7 +2,7 @@ package month2_oop_errors.week1.monday;
 
 public final class Book {
     private final String id;
-    private final String title;
+    private String title;
     private final String isbn;
     private final int copies;
 
@@ -31,6 +31,11 @@ public final class Book {
 
     public String getTitle() {
         return title;
+    }
+
+    /** Cập nhật tiêu đề sau khi kiểm tra hợp lệ. */
+    public void setTitle(String title) {
+        this.title = requireText(title, "title");
     }
 
     /** Trả về null nếu sách được tạo bằng hàm dựng hai đối số. */

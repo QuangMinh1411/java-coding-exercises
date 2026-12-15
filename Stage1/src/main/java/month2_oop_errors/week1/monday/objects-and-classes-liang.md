@@ -349,9 +349,11 @@ final class TimeSnapshot {
 
 ### Bài bổ sung · Mã sách bất biến
 
-[`Book`](Book.java) lưu `id` và `title` trong hai trường `private final`. Hàm dựng áp dụng `trim()` trước khi lưu cả hai giá trị, giữ nguyên khoảng trắng bên trong tiêu đề và ném `IllegalArgumentException` nếu một giá trị là `null` hoặc chỉ chứa khoảng trắng. Đọc hai giá trị qua `getId()` và `getTitle()`. Mã sách được gán một lần trong hàm dựng.
+[`Book`](Book.java) giữ `id` trong trường `private final` và `title` trong trường `private`. Hàm dựng áp dụng `trim()` trước khi lưu cả hai giá trị, giữ nguyên khoảng trắng bên trong tiêu đề và ném `IllegalArgumentException` nếu một giá trị là `null` hoặc chỉ chứa khoảng trắng. Đọc hai giá trị qua `getId()` và `getTitle()`. Mã sách được gán một lần trong hàm dựng.
 
 Hàm dựng `Book(id, title, isbn, copies)` áp dụng `trim()` cho ISBN và ném `IllegalArgumentException` nếu ISBN là `null`, trống sau khi cắt hoặc nếu `copies` âm. Số bản bằng `0` là hợp lệ. Hàm dựng hai đối số tạo bản ghi cơ bản có `0` bản và `getIsbn()` trả về `null`.
+
+Setter gán trực tiếp `this.title = title` sẽ cho phép `setTitle(" ")` thay tiêu đề hợp lệ bằng khoảng trắng. Setter dùng cùng hàm kiểm tra với hàm dựng trước khi gán. Khi kiểm tra ném `IllegalArgumentException`, tiêu đề cũ được giữ. [Ví dụ thứ Sáu](../friday/BookInvariantDemo.java)
 
 ## 10. Mini project · Quản lý mượn thiết bị phòng lab
 
