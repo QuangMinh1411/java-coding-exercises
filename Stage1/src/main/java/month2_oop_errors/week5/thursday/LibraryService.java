@@ -34,12 +34,20 @@ public class LibraryService {
         if (member == null) {
             throw new IllegalArgumentException("Thành viên không được là null.");
         }
-        for (Member registered : members) {
-            if (registered.getId().equals(member.getId())) {
-                throw new IllegalArgumentException("Mã thành viên đã tồn tại: " + member.getId());
-            }
+        if (findMemberById(member.getId()) != null) {
+            throw new IllegalArgumentException("Mã thành viên đã tồn tại: " + member.getId());
         }
         members.add(member);
+    }
+
+    /** Trả về thành viên có mã khớp chính xác hoặc {@code null} nếu không tìm thấy. */
+    public Member findMemberById(String id) {
+        for (Member member : members) {
+            if (member.getId().equals(id)) {
+                return member;
+            }
+        }
+        return null;
     }
 
     /**

@@ -1,0 +1,12 @@
+diff --git a/Stage1/src/main/java/month2_oop_errors/week6/friday/MethodDispatchDemo.java b/Stage1/src/main/java/month2_oop_errors/week6/friday/MethodDispatchDemo.java
+--- a/Stage1/src/main/java/month2_oop_errors/week6/friday/MethodDispatchDemo.java
++++ b/Stage1/src/main/java/month2_oop_errors/week6/friday/MethodDispatchDemo.java
+@@ -13,7 +13,7 @@
+     static void run(PrintStream out) {
+         String text = "java";
+         Object x = text;
+-        out.println(describe(x));
++        out.println(describe((String) x));
+         out.println(describe(text));
+ 
+         FeePolicy standard = new StandardFeePolicy();
