@@ -17,7 +17,7 @@ Chương trình dòng lệnh gọn nhẹ, tách rõ method và lớp theo trách
 | [ArrayStatsCalculator.java](ArrayStatsCalculator.java) | Thống kê mảng số nguyên bằng `for` / `for-each`, dùng `long` tránh tràn, không biến đổi mảng gốc, xử lý an toàn mảng rỗng |
 | [StringAnalyzer.java](StringAnalyzer.java) | Phân tích chuỗi bằng vòng lặp `for` và kỹ thuật hai con trỏ `while (left < right)`, xử lý an toàn chuỗi trống & khoảng trắng |
 | [CliUtilityAppTest.java](../../../../../test/java/month1_syntax_brainstorm/month_project/CliUtilityAppTest.java) | Bộ kiểm thử đơn vị + **18 bộ input/output đầu-cuối** tự động (chạy mỗi ca trên tiến trình Java độc lập) |
-| [expected-io.md](expected-io.md) | Nhật ký đầy đủ input và stdout thực tế của toàn bộ **18 bộ input/output mong đợi** |
+| [expected-io.md](docs/expected-io.md) | Nhật ký đầy đủ input và stdout thực tế của toàn bộ **18 bộ input/output mong đợi** |
 
 ---
 
@@ -75,7 +75,7 @@ java -cp Stage1/target/month-project-classes month1_syntax_brainstorm.month_proj
 
 ## 4. Bảng 18 bộ Input/Output mong đợi (tối thiểu 15 bộ)
 
-Dấu `/` trong cột **Input** biểu thị xuống dòng (`Enter`), `(trống)` biểu thị nhấn `Enter` trực tiếp. Toàn bộ input và stdout nguyên văn nằm tại [expected-io.md](expected-io.md).
+Dấu `/` trong cột **Input** biểu thị xuống dòng (`Enter`), `(trống)` biểu thị nhấn `Enter` trực tiếp. Toàn bộ input và stdout nguyên văn nằm tại [expected-io.md](docs/expected-io.md).
 
 | Bộ | Nhóm & Mục tiêu | Input | Output mong đợi (tóm tắt) | Kết quả |
 | ---: | --- | --- | --- | --- |

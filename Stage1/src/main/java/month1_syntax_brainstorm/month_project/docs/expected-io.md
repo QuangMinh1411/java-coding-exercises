@@ -1,6 +1,6 @@
 # 18 bộ Input/Output mong đợi (đã xác minh thực chạy)
 
-Tài liệu này lưu toàn bộ **18 bộ input/output** (vượt mức tối thiểu 15 bộ) chạy trực tiếp trên lớp [CliUtilityApp.java](CliUtilityApp.java) thông qua bộ kiểm thử [CliUtilityAppTest.java](../../../../../test/java/month1_syntax_brainstorm/month_project/CliUtilityAppTest.java) bằng OpenJDK 25 (`javac 25.0.5.1`).
+Tài liệu này lưu toàn bộ **18 bộ input/output** (vượt mức tối thiểu 15 bộ) chạy trực tiếp trên lớp [CliUtilityApp.java](../CliUtilityApp.java) thông qua bộ kiểm thử [CliUtilityAppTest.java](../../../../../test/java/month1_syntax_brainstorm/month_project/CliUtilityAppTest.java) bằng OpenJDK 25 (`javac 25.0.5.1`).
 
 - Mọi ca đều kết thúc với **mã thoát `0`** và **`stderr` rỗng**.
 - Dòng trống trong khối `Input` tương ứng với nhấn `Enter` trực tiếp (mảng rỗng / chuỗi trống / bỏ trống lựa chọn).
